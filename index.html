@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GET U KNOW ME ARNETA </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="favicon.jpg">
+</head>
+<body>
+    <div class="container">
+        <p id="date-time"></p>
+        <script>
+        function updateDateTime() {
+            const now = new Date();
+            const date = now.toLocaleDateString(); 
+            const time = now.toLocaleTimeString();
+
+            document.getElementById('date-time').textContent = `Date: ${date} | Time: ${time}`;
+        }
+
+        setInterval(updateDateTime, 1000);
+        </script>
+
+        <img src="profile.png" alt="Profile Photo" class="profile-img">
+
+        <h2>
+             GET U KNOW ME 
+        </h2>
+        <h2 class="info"> THE CUTE AND SWEET PERSON </h1>
+
+        <div class="social-links">
+            <div class="social-item">
+                <a href="https://github.com/arnetaalifiana/arnetaalifiana.github.io" target="_blank" class="circle">
+                    <i class="fab fa-github"></i>
+                </a>
+                <p>Github</p>
+            </div>
+            <div class="social-item">
+                <a href="https://www.instagram.com/arnetaalf?igsh=MTgyYzE4bWJnZ3cyYg%3D%3D&utm_source=qr" target="_blank" class="circle">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <p>Instagram</p>
+            </div>
+            <div class="social-item">
+                <a href="https://www.tiktok.com/@iniannahehehe?_t=ZS-90D5mExMMWw&_r=1" target="_blank" class="circle">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <p>Tiktok</p>
+            </div>
+        </div>
+
+        <h3>Contact Information</h3>
+        <table border="1" style="width:100%; border-collapse: collapse;">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Address</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Arneta Alifiana</td>
+                    <td>arnetaalifiana@student.telkomuniversity.ac.id</td>
+                    <td>+6282231430156</td>
+                    <td>CIMAHI</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+</body>
+</html>
